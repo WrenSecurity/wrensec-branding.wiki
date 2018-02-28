@@ -1,4 +1,4 @@
-1. Design Brief
+#1. Design Brief
 
 2. Design Submissions
 Individual or joint submissions, including re-submissions, using editable mockup templates to be provided:
