@@ -3,11 +3,11 @@
 - To position itself as “serious, strong and security focused” player among other security products
 
 ### Brand Personality
-- Serious, strong and security focus.
-- Wren-bird characteristics (relevant or positive ones only): Small but can be bold in behaviour. 
-- "King of Birds” -- The Wren across Europe is associated with the fable of the election of the "king of birds”. The bird that could fly to the highest altitude would be made king. The eagle outflew all other birds, but he was beaten by a small wren that had hidden under his wing. ( Eagle = ForgeRock? )
-- The Wren is known for its loud singing despite its small size.
-- “Small but mighty”, “Atomic”, “Little bruiser”, …
+- Serious, strong and security focused
+- Wren-bird characteristics (relevant or positive ones only): Small but can be bold in behaviour
+- "King of Birds” -- The Wren across Europe is associated with the fable of the election of the "king of birds” The bird that could fly to the highest altitude would be made king. The eagle outflew all other birds, but he was beaten by a small wren that had hidden under his wing. ( Eagle = ForgeRock? )
+- The Wren is known for its loud singing despite its small size
+- “Small but mighty”, “Atomic”, “Little bruiser”
 
 ### Logo family elements 
 - The wordmark “Wren”
