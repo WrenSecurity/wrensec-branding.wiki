@@ -1,9 +1,8 @@
-### 1. Design Brief
+### 1. Design Brief -- In progress
 
-### 2. Design Submissions
+### 2. Design Submissions -- (Templates to be provided)
 
-Individual or joint submissions, including re-submissions, using editable mockup templates to be provided:
-
+Individual or joint submissions, including re-submissions, using editable mockup templates:
 - Logo range:
   - Colors: full color, b&w, reversed and transparent background versions
   - Sizes: large, medium and small sizes
