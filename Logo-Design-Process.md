@@ -1,6 +1,6 @@
-### 1. Design Brief -- In progress
+### 1. Design Brief — In progress
 
-### 2. Design Submissions -- (Templates to be provided)
+### 2. Design Submissions — (Templates to be provided)
 
 Individual or joint submissions, including re-submissions, using editable mockup templates:
 - Logo range:
