@@ -18,9 +18,11 @@ Individual or joint submissions, including re-submissions, using editable mockup
 
 
 ### 3. Shortlist (Survey 1) — Not started
-The primary user group, WREN developers, are surveyed on designs against criteria in the design brief. Examples:
-Which design conveys “Serious, strong and secure”. Please order from most to least.
-Which one is “a better contender” among its competitors. Please order …
+The primary user group, WREN developers, are surveyed on designs against criteria in the design brief. 
+Example:
+- Which design conveys “Serious, strong and secure”. Please order from most to least.
+- Which one is “a better contender” among its competitors. Please order …
+
 The three highest total scores are shortlisted for next stage.
 
 
