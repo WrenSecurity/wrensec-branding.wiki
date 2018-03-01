@@ -11,7 +11,7 @@
 
 ### Logo family elements 
 - The wordmark “Wren”
-- An associated logomark. Able to work alone, as well as with wordmark
+- An associated logo-mark (image or typographic). Able to appear alone, as well as with wordmark
 - Able to incorporate family product suffixes: AM / DS / IDM / IG / ICF
 - Able to incorporate the word “Security”, as in “Wren Security”
 
