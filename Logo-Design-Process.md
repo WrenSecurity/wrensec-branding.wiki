@@ -1,8 +1,8 @@
 ### 1. Design Brief — In progress
 
-### 2. Design Submissions — (Templates to be provided)
+### 2. Design Submissions — Now open for submissions
 
-Individual or joint submissions, including re-submissions, using editable mockup templates:
+Individual or joint submissions, including re-submissions, using editable mockup [templates](https://github.com/WrenSecurity/wrensec-branding/wiki/Logo-Submission-Templates):
 - Logo range:
   - Colors: full color, b&w, reversed and transparent background versions
   - Sizes: large, medium and small sizes
