@@ -37,7 +37,7 @@ When ready to submit a design create a new Wiki page titled, eg "Design-1" with 
 
 
 
-### 5 - Against the competition -- place your a fu logo in the centre
+### 5 - Against the competition -- place your the full logo in the centre
 
 
 ![logo template - Among competitors](https://github.com/WrenSecurity/wrensec-branding/blob/master/5-wren-logo-submit-comp.svg)
