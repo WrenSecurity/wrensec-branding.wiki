@@ -6,6 +6,6 @@ All contributions are welcome whether you are a designer or a developer. But bef
 
 ### Submitting designs
 
-When submitting your design proposals use the provided [templates](https://github.com/WrenSecurity/wrensec-branding/wiki/Logo-Submission-Templates).
+When submitting your design proposals use the [templates](https://github.com/WrenSecurity/wrensec-branding/wiki/Logo-Submission-Templates) provided.
 
 Thank you!
