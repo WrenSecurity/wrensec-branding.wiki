@@ -1,4 +1,4 @@
-Here is a list of templates to guide you in designing the different versions needed for the Wren logo. The files are available from the [wrensec-branding repo](https://github.com/WrenSecurity/wrensec-branding).
+Here is a list of templates to guide you in designing the different versions needed for the Wren logo. The files are available from the [wrensec-branding repo](https://github.com/WrenSecurity/wrensec-branding/templates).
 
 When ready to submit a design create a new Wiki page titled, eg "Design-1" or whatever number is next.
 
