@@ -2,7 +2,7 @@
 
 ### 2. Design Submissions — Now open for submissions
 
-Individual or joint submissions, including re-submissions, using editable mockup [templates](https://github.com/WrenSecurity/wrensec-branding/wiki/Logo-Submission-Templates):
+Individual or joint submissions, including re-submissions, using editable mockup [templates](https://github.com/WrenSecurity/wrensec-branding/blob/master/templates/):
 - Logo range:
   - Colors: full color, b&w, reversed and transparent background versions
   - Sizes: large, medium and small sizes
