@@ -1,4 +1,4 @@
-It is not enough that a logo looks good on its own. It need to work in different situations, often restricted, while still deliver their meaning.
+It is not enough that a logo looks good on its own. Logos need to work in different situations, often restricted by space or color. For that reason variations of the logo need to be designed and tested.
 
 Below is a list of templates that will help you design for the different logo versions. The files are available from the [wrensec-branding repo](https://github.com/WrenSecurity/wrensec-branding/blob/master/templates/).
 
